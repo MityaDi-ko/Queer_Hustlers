@@ -32,15 +32,21 @@ jobs:
             -o travel.png
           ls -lh travel.png
 
+      - name: Download SVG widgets from Worker
+        run: |
+          curl --fail --show-error -sSL "https://torn-respect-tracker.memodim-f.workers.dev/schedule.svg" -o schedule.svg
+          curl --fail --show-error -sSL "https://torn-respect-tracker.memodim-f.workers.dev/oc_roles.svg" -o oc_roles.svg
+          ls -lh schedule.svg oc_roles.svg
+
       - name: Commit and push changes
         run: |
           git config --global user.name "GitHub Actions Bot"
           git config --global user.email "actions@github.com"
 
-          git add travel.png
+          git add travel.png schedule.svg oc_roles.svg
           if git diff --staged --quiet; then
-            echo "No changes in screenshot."
+            echo "No changes in files."
           else
-            git commit -m "Auto-update travel screenshot [skip ci]"
+            git commit -m "Auto-update travel screenshot and SVG widgets [skip ci]"
             git push
           fi

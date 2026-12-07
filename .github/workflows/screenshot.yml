@@ -44,7 +44,6 @@ jobs:
           with open("assets/qh_logo.base64.txt", "r", encoding="utf-8") as f:
               b64 = f.read().strip()
 
-          # Якщо у файлі вже є префікс data:image/..., прибираємо дублікат
           if b64.startswith("data:"):
               b64 = b64.split(",", 1)[1].strip()
 
@@ -54,10 +53,11 @@ jobs:
           with open("oc_roles.svg", "r", encoding="utf-8") as f:
               svg = f.read()
 
-          if "<!-- QH_LOGO_SLOT -->" not in svg:
-              raise RuntimeError("Placeholder <!-- QH_LOGO_SLOT --> not found in oc_roles.svg")
+          placeholder = "__QH_LOGO_SLOT__"
+          if placeholder not in svg:
+              raise RuntimeError(f"Placeholder {placeholder} not found in oc_roles.svg")
 
-          svg = svg.replace("<!-- QH_LOGO_SLOT -->", logo_tag, 1)
+          svg = svg.replace(placeholder, logo_tag, 1)
 
           with open("oc_roles.svg", "w", encoding="utf-8") as f:
               f.write(svg)

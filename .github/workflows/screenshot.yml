@@ -38,6 +38,32 @@ jobs:
           curl --fail --show-error -sSL "https://torn-respect-tracker.memodim-f.workers.dev/oc_roles.svg" -o oc_roles.svg
           ls -lh schedule.svg oc_roles.svg
 
+      - name: Inject QH logo base64 into oc_roles.svg
+        run: |
+          python3 - <<'EOF'
+          with open("assets/qh_logo.base64.txt", "r", encoding="utf-8") as f:
+              b64 = f.read().strip()
+
+          # Якщо у файлі вже є префікс data:image/..., прибираємо дублікат
+          if b64.startswith("data:"):
+              b64 = b64.split(",", 1)[1].strip()
+
+          # Підстав свої координати x, y, width, height під місце логотипа в oc_roles.svg
+          logo_tag = f'<image x="14" y="54" width="68" height="68" href="data:image/png;base64,{b64}" />'
+
+          with open("oc_roles.svg", "r", encoding="utf-8") as f:
+              svg = f.read()
+
+          if "<!-- QH_LOGO_SLOT -->" not in svg:
+              raise RuntimeError("Placeholder <!-- QH_LOGO_SLOT --> not found in oc_roles.svg")
+
+          svg = svg.replace("<!-- QH_LOGO_SLOT -->", logo_tag, 1)
+
+          with open("oc_roles.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
+          EOF
+          ls -lh oc_roles.svg
+
       - name: Commit and push changes
         run: |
           git config --global user.name "GitHub Actions Bot"

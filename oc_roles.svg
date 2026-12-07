@@ -1,21 +1,16 @@
 <svg width="420" height="165" viewBox="0 0 420 165" xmlns="http://www.w3.org/2000/svg">
-    <style>
-      .bg { fill: #161616; stroke: #2d2d2d; stroke-width: 2; rx: 8; }
-      .title { fill: #388e3c; font-family: sans-serif; font-size: 13px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; }
-      .footer { fill: #555555; font-family: sans-serif; font-size: 10px; }
-    </style>
+    <rect width="416" height="161" x="2" y="2" rx="8" fill="#161616" stroke="#2d2d2d" stroke-width="2" />
 
-    <rect width="416" height="161" x="2" y="2" class="bg" />
-    
     <!-- Заголовок зліва -->
-    <text x="16" y="24" class="title">Organized Crime Roles</text>
-    
+    <text x="16" y="24" fill="#388e3c" font-family="sans-serif" font-size="13" font-weight="bold" letter-spacing="0.5">ORGANIZED CRIME ROLES</text>
+
     <!-- Дворядковий підпис праворуч -->
     <text x="404" y="20" fill="#777777" font-family="sans-serif" font-size="8.5" text-anchor="end">Based on your personal crimes</text>
     <text x="404" y="31" fill="#777777" font-family="sans-serif" font-size="8.5" text-anchor="end">according to conditional formulas</text>
-    
-    <!-- Логотип QH у вільний простір шапки над колонкою нікнеймів -->
-    <image href="data:image/webp;base64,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" x="15" y="36" width="80" height="80" preserveAspectRatio="xMidYMid meet" opacity="0.9" />
+
+    <!-- Векторний знак QH замість data:image base64 -->
+    <rect x="20" y="42" width="68" height="48" rx="6" fill="#202020" stroke="#2d2d2d" stroke-width="1" />
+    <text x="54" y="72" fill="#7cfc00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">QH</text>
 
     <g transform="translate(124.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">PICKLOCK</text></g><g transform="translate(153.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">PICKPOCKET</text></g><g transform="translate(182.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">THIEF</text></g><g transform="translate(211.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">HACKER</text></g><g transform="translate(240.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">WIRETAPPER</text></g><g transform="translate(269.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">HUSTLER</text></g><g transform="translate(298.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">FORGER</text></g><g transform="translate(327.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">ARSONIST</text></g><g transform="translate(356.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">CLEANER</text></g><g transform="translate(385.5, 100) rotate(-90)"><text x="0" y="3" fill="#aaaaaa" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="start">LOOKOUT</text></g>
     <line x1="16" y1="105" x2="404" y2="105" stroke="#333333" stroke-width="1" />
@@ -28,36 +23,36 @@
         </clipPath>
         <text x="16" y="128" fill="#ffd700" font-family="sans-serif" font-size="12" font-weight="bold" clip-path="url(#clip-oc-name-0)">Ni_Klaus</text>
       </g>
-        <rect x="111" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="124.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">42.8</text>
+        <rect x="111" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="124.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">42.8</text>
       
-        <rect x="140" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="153.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">27.7</text>
+        <rect x="140" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="153.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">27.7</text>
       
-        <rect x="169" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="182.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">34.2</text>
+        <rect x="169" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="182.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">34.2</text>
       
-        <rect x="198" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="211.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">4.5</text>
+        <rect x="198" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="211.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">4.5</text>
       
-        <rect x="227" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="240.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">8.1</text>
+        <rect x="227" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="240.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">8.1</text>
       
-        <rect x="256" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="269.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">8.2</text>
+        <rect x="256" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="269.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">8.2</text>
       
-        <rect x="285" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="298.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">74.7</text>
+        <rect x="285" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="298.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">74.7</text>
       
-        <rect x="314" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="327.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">7.4</text>
+        <rect x="314" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="327.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">7.4</text>
       
-        <rect x="343" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="356.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">4</text>
+        <rect x="343" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="356.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">4</text>
       
-        <rect x="372" y="114" width="27" height="20" rx="3" style="fill: #1e4620; stroke: #2e7d32; stroke-width: 1;" />
-        <text x="385.5" y="128" style="fill: #7cfc00; font-weight: bold;" font-family="sans-serif" font-size="8.5" text-anchor="middle">46.8</text>
+        <rect x="372" y="114" width="27" height="20" rx="3" fill="#1e4620" stroke="#2e7d32" stroke-width="1" />
+        <text x="385.5" y="128" fill="#7cfc00" font-weight="bold" font-family="sans-serif" font-size="8.5" text-anchor="middle">46.8</text>
       <line x1="16" y1="138" x2="404" y2="138" stroke="#252525" stroke-width="1" />
 
-    <text x="16" y="157" class="footer">Sync once a day • 11:00 UTC</text>
+    <text x="16" y="157" fill="#555555" font-family="sans-serif" font-size="10">Sync once a day • 11:00 UTC</text>
   </svg>

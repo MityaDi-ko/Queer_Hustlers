@@ -48,7 +48,7 @@ jobs:
               b64 = b64.split(",", 1)[1].strip()
 
           # Підстав свої координати x, y, width, height під місце логотипа в oc_roles.svg
-          logo_tag = f'<image x="12" y="34" width="107" height="81" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{b64}" />'
+          logo_tag = f'<image x="7" y="34" width="107" height="81" preserveAspectRatio="xMidYMid meet" href="data:image/png;base64,{b64}" />'
 
           with open("oc_roles.svg", "r", encoding="utf-8") as f:
               svg = f.read()

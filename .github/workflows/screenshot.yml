@@ -1,9 +1,13 @@
+
 name: Daily Torn Travel Screenshot
 
 on:
   schedule:
-      - cron: '23 4 * * *'
+    - cron: '11 2 * * *'
+      timezone: "Europe/Kyiv"
+
   workflow_dispatch:
+
 
 concurrency:
   group: daily-torn-screenshot

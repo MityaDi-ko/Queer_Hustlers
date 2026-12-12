@@ -3,7 +3,7 @@ name: Daily Torn Travel Screenshot
 
 on:
   schedule:
-    - cron: '13 2 * * *'
+    - cron: '33 2 * * *'
       timezone: "Europe/Kyiv"
 
   workflow_dispatch:

@@ -1,20 +1,12 @@
 
 name: Daily Torn Travel Screenshot
 
-
 on:
   schedule:
-    # Тимчасова перевірка: кожні 15 хвилин
-    - cron: '7,22,37,52 * * * *'
-      timezone: "Europe/Kyiv"
-
-    # Постійний щоденний запуск
-    - cron: '17 2 * * *'
+    - cron: '17 23 * * *'
       timezone: "Europe/Kyiv"
 
   workflow_dispatch:
-
-
 
 concurrency:
   group: daily-torn-screenshot
@@ -22,6 +14,7 @@ concurrency:
 
 permissions:
   contents: write
+
 
 jobs:
   take-screenshot:
